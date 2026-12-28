@@ -7,7 +7,7 @@
 
 An interactive, zero-dependency Python & HTML5 tracing tool for rapidly quantifying **contour length (*l*)**, **straight end-to-end length (*l*<sub>eff</sub>)**, **waviness factor (*u*)**, and **processing-induced breakage** of 1D conductive fillers (CNTs, CNFs, stainless steel fibers, silver nanowires) directly from SEM, TEM, and optical micrographs.
 
-![Fiber Waviness Analyzer Demo](docs/demo.png)
+![Fiber Waviness Analyzer Demo](demo.png)
 
 ---
 
